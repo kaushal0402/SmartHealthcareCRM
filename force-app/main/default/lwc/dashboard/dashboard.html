@@ -1,0 +1,53 @@
+<template>
+
+    <lightning-card
+        title="Smart Healthcare Dashboard"
+        icon-name="standard:dashboard">
+
+        <div class="slds-grid slds-wrap slds-p-around_medium">
+
+            <div class="slds-col slds-size_1-of-4 slds-p-around_small">
+                <lightning-card title="Patients">
+                    <div class="slds-p-around_medium slds-text-align_center">
+                        <p class="slds-text-heading_large">
+                            {patientCount}
+                        </p>
+                    </div>
+                </lightning-card>
+            </div>
+
+            <div class="slds-col slds-size_1-of-4 slds-p-around_small">
+                <lightning-card title="Doctors">
+                    <div class="slds-p-around_medium slds-text-align_center">
+                        <p class="slds-text-heading_large">
+                            {doctorCount}
+                        </p>
+                    </div>
+                </lightning-card>
+            </div>
+
+            <div class="slds-col slds-size_1-of-4 slds-p-around_small">
+                <lightning-card title="Appointments">
+                    <div class="slds-p-around_medium slds-text-align_center">
+                        <p class="slds-text-heading_large">
+                            {appointmentCount}
+                        </p>
+                    </div>
+                </lightning-card>
+            </div>
+
+            <div class="slds-col slds-size_1-of-4 slds-p-around_small">
+                <lightning-card title="Bills">
+                    <div class="slds-p-around_medium slds-text-align_center">
+                        <p class="slds-text-heading_large">
+                            {billingCount}
+                        </p>
+                    </div>
+                </lightning-card>
+            </div>
+
+        </div>
+
+    </lightning-card>
+
+</template>

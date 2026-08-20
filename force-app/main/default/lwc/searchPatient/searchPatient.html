@@ -1,0 +1,45 @@
+<template>
+
+    <lightning-card
+        title="Search Patient"
+        icon-name="standard:search">
+
+        <div class="slds-p-around_medium">
+
+            <lightning-input
+                type="search"
+                label="Patient Name"
+                placeholder="Enter patient name"
+                value={searchTerm}
+                onchange={handleSearchChange}>
+            </lightning-input>
+
+            <div class="slds-m-top_medium">
+
+                <lightning-button
+                    variant="brand"
+                    label="Search"
+                    onclick={handleSearch}>
+                </lightning-button>
+
+            </div>
+
+            <template if:true={patients}>
+
+                <div class="slds-m-top_medium">
+
+                    <lightning-datatable
+                        key-field="Id"
+                        data={patients}
+                        columns={columns}>
+                    </lightning-datatable>
+
+                </div>
+
+            </template>
+
+        </div>
+
+    </lightning-card>
+
+</template>

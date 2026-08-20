@@ -1,0 +1,41 @@
+<template>
+    <lightning-card
+        title="Billing"
+        icon-name="standard:orders">
+
+        <div class="slds-p-around_medium">
+
+            <lightning-input
+                label="Patient Id"
+                value={patientId}
+                onchange={handlePatientChange}>
+            </lightning-input>
+
+            <lightning-input
+                type="number"
+                label="Amount"
+                value={amount}
+                onchange={handleAmountChange}>
+            </lightning-input>
+
+            <lightning-combobox
+                label="Payment Status"
+                value={status}
+                options={statusOptions}
+                onchange={handleStatusChange}>
+            </lightning-combobox>
+
+            <div class="slds-m-top_medium">
+
+                <lightning-button
+                    variant="brand"
+                    label="Create Bill"
+                    onclick={handleCreateBill}>
+                </lightning-button>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+</template>

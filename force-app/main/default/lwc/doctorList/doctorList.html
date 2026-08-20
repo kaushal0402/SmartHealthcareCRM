@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Doctors" icon-name="standard:user">
+
+        <div class="slds-m-around_medium">
+
+            <template if:true={doctors}>
+                <lightning-datatable
+                    key-field="Id"
+                    data={doctors}
+                    columns={columns}>
+                </lightning-datatable>
+            </template>
+
+            <template if:true={error}>
+                <p class="slds-text-color_error">
+                    Error loading doctors.
+                </p>
+            </template>
+
+        </div>
+
+    </lightning-card>
+</template>
